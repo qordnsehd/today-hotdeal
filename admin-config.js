@@ -2,7 +2,7 @@
    이 파일의 PIN 하나만 바꾸면 관리자 잠금 번호가 바뀝니다.
    (진짜 인증이 아니라 실수로 들어오는 걸 막는 가벼운 잠금입니다.) */
 window.ADMIN_CONFIG = {
-  PIN: "1205",
+  PASS_HASH: "dcadfbcbd13de66d787316f23465628a263ab9dbf1189a10216dac1fc923dfe5",
 
   OWNER: "qordnsehd",
   REPO: "today-hotdeal",

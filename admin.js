@@ -6,7 +6,7 @@
 
   /* ─────────────────────────── 설정 ─────────────────────────── */
   var CFG = window.ADMIN_CONFIG || {};
-  var PIN = String(CFG.PIN == null ? "1205" : CFG.PIN);
+  var PASS_HASH = String(CFG.PASS_HASH || "");
   var OWNER = CFG.OWNER || "qordnsehd";
   var REPO = CFG.REPO || "today-hotdeal";
   var BRANCH = CFG.BRANCH || "main";
@@ -23,6 +23,7 @@
   var LS_DRAFT = "today-hotdeal-admin-draft-v1";
   var LS_TOKEN = "today-hotdeal-admin-token-v1";
   var SS_UNLOCK = "today-hotdeal-admin-unlocked-v1";
+  var LS_KEY = "today-hotdeal-admin-key-v1";
   var DAY = 86400000;
 
   var ITEM_KEYS = ["id", "rank", "title", "brand", "store", "category", "badge", "price", "originalPrice", "off", "rating", "reviews", "priceNote", "desc", "ship", "image", "links", "tags"];
@@ -403,26 +404,45 @@
   }
 
   /* ─────────────────────────── 잠금 ─────────────────────────── */
-  function initLock() {
-    var form = $("lockForm"), inp = $("pinInput");
-    inp.addEventListener("input", function () {
-      inp.value = inp.value.replace(/[^0-9]/g, "").slice(0, 4);
-      $("pinErr").textContent = "";
+  function sha256Hex(s) {
+    return crypto.subtle.digest("SHA-256", new TextEncoder().encode(s)).then(function (buf) {
+      var out = "";
+      new Uint8Array(buf).forEach(function (b) { out += b.toString(16).padStart(2, "0"); });
+      return out;
     });
+  }
+  function initLock() {
+    var form = $("lockForm"), inp = $("pinInput"), forget = $("forgetKey");
+    inp.addEventListener("input", function () { $("pinErr").textContent = ""; });
     form.addEventListener("submit", function (ev) {
       ev.preventDefault();
-      var v = inp.value;
-      if (!/^\d{4}$/.test(v)) { $("pinErr").textContent = "PIN 4자리를 입력해 주세요."; inp.focus(); return; }
-      if (v === PIN) { inp.value = ""; $("pinErr").textContent = ""; unlock(); }
-      else { $("pinErr").textContent = "PIN이 맞지 않아요. 다시 입력해 주세요."; inp.value = ""; inp.focus(); }
+      var v = inp.value.trim();
+      if (!v) { $("pinErr").textContent = "열쇠 문구를 입력해 주세요."; inp.focus(); return; }
+      sha256Hex(v).then(function (h) {
+        if (h === PASS_HASH) {
+          inp.value = ""; $("pinErr").textContent = "";
+          try { localStorage.setItem(LS_KEY, PASS_HASH); } catch (e) {}
+          unlock();
+        } else {
+          $("pinErr").textContent = "열쇠 문구가 맞지 않아요. 다시 입력해 주세요.";
+          inp.value = ""; inp.focus();
+        }
+      }).catch(function () { $("pinErr").textContent = "이 브라우저에서는 잠금 확인을 할 수 없어요."; });
+    });
+    if (forget) forget.addEventListener("click", function () {
+      try { localStorage.removeItem(LS_KEY); } catch (e) {}
+      $("pinErr").textContent = "";
+      $("pinNote").textContent = "이 기기에 기억된 열쇠를 지웠어요.";
+      inp.value = ""; inp.focus();
     });
     var unlocked = false;
-    try { unlocked = sessionStorage.getItem(SS_UNLOCK) === "1"; } catch (e) {}
+    try { unlocked = sessionStorage.getItem(SS_UNLOCK) === "1" || localStorage.getItem(LS_KEY) === PASS_HASH; } catch (e) {}
     if (unlocked) unlock();
     else { $("lockScreen").hidden = false; $("app").hidden = true; inp.focus(); }
   }
   function unlock() {
     try { sessionStorage.setItem(SS_UNLOCK, "1"); } catch (e) {}
+    try { localStorage.setItem(LS_KEY, PASS_HASH); } catch (e) {}
     $("lockScreen").hidden = true;
     $("app").hidden = false;
     if (!S.ready) bootApp();

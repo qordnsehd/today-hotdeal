@@ -16,13 +16,13 @@
   <h1>관리자 대시보드</h1>
   <p class="lock-desc">상품 데이터(deals.json)를 들여다보고, 고치고, 저장하는 화면이에요.</p>
   <form id="lockForm" novalidate>
-    <label class="sr" for="pinInput">관리자 PIN 4자리</label>
-    <input id="pinInput" class="pin" type="password" inputmode="numeric" autocomplete="off" maxlength="4" placeholder="PIN 4자리" aria-describedby="pinErr pinNote">
+    <label class="sr" for="pinInput">관리자 열쇠 문구</label>
+    <input id="pinInput" class="pin" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="64" placeholder="열쇠 문구" aria-describedby="pinErr pinNote">
     <p id="pinErr" class="pin-err" role="alert"></p>
     <button class="btn primary block" type="submit" id="unlockBtn">들어가기</button>
   </form>
-  <p id="pinNote" class="pin-note">이 잠금은 실제 인증이 아니라, 실수로 들어오는 걸 막기 위한 가벼운 잠금이에요.</p>
-  <p class="lock-foot"><a href="./">← 공개 페이지 보기</a></p>
+  <p id="pinNote" class="pin-note">관리자만 쓰는 화면이에요. 한 번 열쇠를 넣으면 이 기기가 기억해요.</p>
+  <p class="lock-foot"><button type="button" id="forgetKey">이 기기에 기억된 열쇠 지우기</button> · <a href="./">← 공개 페이지 보기</a></p>
 </main>
 
 <div id="app" hidden>
