@@ -55,6 +55,27 @@
   .hdr nav a.k{background:var(--kakao); border-color:var(--kakao); color:#1b1600}
   @media (max-width:700px){ .hdr nav a.ghost{display:none} .hdr .wrap{height:56px} .logo{font-size:15.5px} .logo .sub{display:none} }
 
+  /* ── connect (top channels) ─────────── */
+  .connect{background:#fff; border-bottom:1px solid var(--line); padding:13px 0 14px}
+  .connect-t{margin:0 0 9px; font-size:12.5px; font-weight:800; color:var(--ink2); letter-spacing:-.01em}
+  .connect-t b{color:var(--accent); font-weight:900; margin-right:4px}
+  .connect-grid{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px}
+  .cn{
+    display:flex; align-items:center; justify-content:center; gap:5px; min-height:46px; padding:9px 10px;
+    border-radius:12px; font-size:13px; font-weight:900; letter-spacing:-.02em; line-height:1.25; text-align:center;
+    background:var(--kakao); color:#1b1600; border:1px solid rgba(27,22,0,.07);
+    box-shadow:0 4px 12px rgba(254,229,0,.22); transition:transform .12s ease, filter .12s ease;
+  }
+  .cn:active{transform:translateY(1px)}
+  .cn.open{background:var(--point); color:#fff; border-color:var(--point); box-shadow:0 6px 16px rgba(17,19,24,.16)}
+  @media (hover:hover){ .cn:hover{filter:brightness(.97)} .cn.open:hover{filter:brightness(1.12)} }
+  @media (max-width:760px){
+    .connect{padding:11px 0 12px}
+    .connect-t{font-size:12px; margin-bottom:8px}
+    .connect-grid{grid-template-columns:repeat(2,minmax(0,1fr)); gap:7px}
+    .cn{min-height:44px; padding:8px 6px; font-size:12.5px; border-radius:11px}
+  }
+
   /* ── hero ───────────────────────────── */
   .hero{
     background:
@@ -331,6 +352,18 @@
     </nav>
   </div>
 </header>
+
+<section class="connect" aria-label="채널 추가하고 핫딜 먼저 받기">
+  <div class="wrap">
+    <p class="connect-t"><b>💬</b>채널 추가하면 핫딜 먼저 받기</p>
+    <div class="connect-grid">
+      <a class="cn" href="https://pf.kakao.com/_VQqxmX/friend" target="_blank" rel="noopener">쇼핑마니아 채널 추가</a>
+      <a class="cn" href="https://pf.kakao.com/_jnSeX/friend" target="_blank" rel="noopener">오토링 채널 추가</a>
+      <a class="cn" href="https://pf.kakao.com/_xiFriX/friend" target="_blank" rel="noopener">오토링크 채널 추가</a>
+      <a class="cn open" href="https://open.kakao.com/o/gxTOTTYi" target="_blank" rel="noopener">🔥 노드앤코 핫딜방 입장</a>
+    </div>
+  </div>
+</section>
 
 <section class="hero">
   <div class="wrap">
