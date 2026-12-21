@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "checkedAt": "2026-11-27 16:10 KST",
   "siteTitle": "오늘의 핫딜 · 드림이의 특가 편집샵",
   "curator": {
@@ -22,35 +22,718 @@
     "sub": "선물세트 구성 그대로 159,000원 · 브랜드 공식 스토어 판매가"
   },
   "items": [
-    {"id": "coupang-20261219-handcream", "rank": null, "title": "메디플라워 보니타 가든 핸드크림 6종세트", "store": "쿠팡", "category": "뷰티·케어", "badge": "연말 선물", "price": 11900, "originalPrice": null, "off": null, "rating": 5.0, "reviews": "10,126", "priceNote": "인포크링크 등록가 · 2026-12-19 기준", "desc": "시어버터·보태니컬 6종 75ml + 쇼핑백 — 1만 원대 연말 선물 세트", "ship": "로켓배송", "image": "images/handcream_1219.jpg", "links": [{"label": "쿠팡에서 11,900원에 보기", "url": "https://link.coupang.com/a/jBeNDpJeii", "primary": true}], "inpock": "https://link.inpock.co.kr/to0719", "tags": ["핸드크림", "선물세트", "연말", "메디플라워", "보니타가든", "6종"]},
-    {"id": "coupang-20261219-candle", "rank": null, "title": "양키캔들 보티브 캔들 3종 선물세트", "store": "쿠팡", "category": "생활·가전", "badge": "집들이 선물", "price": 14160, "originalPrice": null, "off": null, "rating": 5.0, "reviews": "1,651", "priceNote": "인포크링크 등록가 · 2026-12-19 기준", "desc": "보티브 캔들 3종(향 랜덤) + 실버나무 홀더 + 선물박스 + 쇼핑백", "ship": "로켓배송", "image": "images/candle_1219.jpg", "links": [{"label": "쿠팡에서 14,160원에 보기", "url": "https://link.coupang.com/a/jBePyHzDPw", "primary": true}], "inpock": "https://link.inpock.co.kr/to0719", "tags": ["양키캔들", "보티브", "캔들", "선물세트", "집들이", "연말"]},
-    {"id": "coupang-20261219-blanket", "rank": null, "title": "코멧 홈 포근 플리스 똑딱이 담요", "store": "쿠팡", "category": "겨울·방한", "badge": "무릎담요", "price": 6590, "originalPrice": null, "off": null, "rating": 5.0, "reviews": "6,257", "priceNote": "인포크링크 등록가 · 2026-12-19 기준", "desc": "플리스 + 극세사 양면 똑딱이 담요 — 무릎·어깨 망토 겸용", "ship": "로켓배송", "image": "images/blanket_1219.jpg", "links": [{"label": "쿠팡에서 6,590원에 보기", "url": "https://link.coupang.com/a/jBeRt0zN36", "primary": true}], "inpock": "https://link.inpock.co.kr/to0719", "tags": ["담요", "무릎담요", "똑딱이", "코멧", "겨울", "방한"]},
-    {"id": "xmas-tree-set", "rank": null, "title": "120cm 트리 + 지네전구 + 오너먼트 풀세트", "store": "쿠팡", "category": "🎄 크리스마스", "badge": "트리 풀세트", "price": 29900, "originalPrice": null, "off": null, "rating": null, "reviews": null, "priceNote": "인포크링크 등록가 · 2026-12-17 기준", "desc": "전구·오너먼트·보관가방까지 한 번에 끝내는 120cm 인조트리", "ship": "", "image": "images/xmas_tree_set.jpg", "links": [{"label": "쿠팡에서 29,900원에 보기", "url": "https://link.coupang.com/a/jx4hAO6Fbw", "primary": true}], "inpock": "https://link.inpock.co.kr/to0719", "tags": ["크리스마스", "트리", "120cm", "지네전구", "오너먼트", "선물"]},
-    {"id": "xmas-lights", "rank": null, "title": "드레스 지네전구 600구 + 탑별 200cm", "store": "쿠팡", "category": "🎄 크리스마스", "badge": "600구 전구", "price": 28900, "originalPrice": null, "off": null, "rating": null, "reviews": null, "priceNote": "인포크링크 등록가 · 2026-12-17 기준", "desc": "트리에 감으면 끝 — 15줄 600구 전구와 탑별", "ship": "", "image": "images/xmas_lights.jpg", "links": [{"label": "쿠팡에서 28,900원에 보기", "url": "https://link.coupang.com/a/jx4niOPpEi", "primary": true}], "inpock": "https://link.inpock.co.kr/to0719", "tags": ["크리스마스", "지네전구", "전구", "탑별", "트리장식", "선물"]},
-    {"id": "xmas-ornament", "rank": null, "title": "베베데코 트리 오너먼트 장식 세트", "store": "쿠팡", "category": "🎄 크리스마스", "badge": "화이트·실버", "price": 29900, "originalPrice": null, "off": null, "rating": null, "reviews": null, "priceNote": "인포크링크 등록가 · 2026-12-17 기준", "desc": "화이트·실버 톤 장식으로 트리 분위기 바꾸기", "ship": "", "image": "images/xmas_ornament.jpg", "links": [{"label": "쿠팡에서 29,900원에 보기", "url": "https://link.coupang.com/a/jx4uE9akWO", "primary": true}], "inpock": "https://link.inpock.co.kr/to0719", "tags": ["크리스마스", "오너먼트", "트리장식", "베베데코", "화이트", "실버"]},
-    {"id": "xmas-minitree", "rank": null, "title": "올인원 LED 미니트리 + 전구 100구 + 스커트 세트", "store": "쿠팡", "category": "🎄 크리스마스", "badge": "미니트리 세트", "price": 20930, "originalPrice": null, "off": null, "rating": null, "reviews": null, "priceNote": "인포크링크 등록가 · 2026-12-17 기준", "desc": "미니트리·전구·스커트까지 한 세트 — 원룸·사무실 책상용", "ship": "", "image": "images/xmas_minitree.jpg", "links": [{"label": "쿠팡에서 20,930원에 보기", "url": "https://link.coupang.com/a/jx4wn9snSe", "primary": true}], "inpock": "https://link.inpock.co.kr/to0719", "tags": ["크리스마스", "미니트리", "LED", "전구", "스커트", "원룸"]},
-    {"id": "xmas-moodlight", "rank": null, "title": "TV 뮤직워터볼 무드등 (눈 내리는 크리스마스)", "store": "쿠팡", "category": "🎄 크리스마스", "badge": "무드등", "price": 41930, "originalPrice": null, "off": null, "rating": null, "reviews": null, "priceNote": "인포크링크 등록가 · 2026-12-17 기준", "desc": "눈 내리는 TV 워터볼 — 음악 나오는 크리스마스 무드등", "ship": "", "image": "images/xmas_moodlight.jpg", "links": [{"label": "쿠팡에서 41,930원에 보기", "url": "https://link.coupang.com/a/jx4wV4N1Ii", "primary": true}], "inpock": "https://link.inpock.co.kr/to0719", "tags": ["크리스마스", "무드등", "워터볼", "TV", "뮤직", "선물"]},
-    {"id": "xmas-snowglobe", "rank": null, "title": "미니 눈사람 가족 워터볼", "store": "쿠팡", "category": "🎄 크리스마스", "badge": "6천원대", "price": 6230, "originalPrice": null, "off": null, "rating": null, "reviews": null, "priceNote": "인포크링크 등록가 · 2026-12-17 기준", "desc": "6천원대 선물 소품 — 책상 위 미니 워터볼", "ship": "", "image": "images/xmas_snowglobe.jpg", "links": [{"label": "쿠팡에서 6,230원에 보기", "url": "https://link.coupang.com/a/jx4xCBgBpY", "primary": true}], "inpock": "https://link.inpock.co.kr/to0719", "tags": ["크리스마스", "워터볼", "눈사람", "선물", "소품"]},
-    {"id": "coupang-20261216-01", "rank": null, "title": "하루온 군인핫팩 160g 30개", "store": "쿠팡", "category": "생활", "price": 12660, "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/141596891207253-e010e829-ed6e-45f5-8d31-5f2312a1a68e.jpg", "links": [{"label": "쿠팡에서 보기", "url": "https://link.coupang.com/a/jwcOkiSu04", "primary": true}]},
-{"id": "coupang-20261216-02", "rank": null, "title": "롤앤롤 라벤더 화장지 30롤 3개", "store": "쿠팡", "category": "생활", "price": 32140, "image": "https://t4a.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/60f1/dc06e98dfda5070d118159a09bb7ce37561fb05346357a38c9f0967a935b.png", "links": [{"label": "쿠팡에서 보기", "url": "https://link.coupang.com/a/jwcPS9u2zQ", "primary": true}]},
-{"id": "coupang-20261216-03", "rank": null, "title": "터치 고농축 액체세제 코델리아 3.05L 8개", "store": "쿠팡", "category": "생활", "price": 39300, "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/8858/e4a0fd5e03f295ac69cd8d3123171f5e2d607165c33cf879e83857acabcd.jpg", "links": [{"label": "쿠팡에서 보기", "url": "https://link.coupang.com/a/jwcQYBMO4q", "primary": true}]},
-{"id": "coupang-20261216-04", "rank": null, "title": "테조 퍼퓸 포밍 핸드워시 6개", "store": "쿠팡", "category": "생활", "price": 21740, "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/299681534076295-58dd9553-bd51-476b-98c4-a7f4082351c8.jpg", "links": [{"label": "쿠팡에서 보기", "url": "https://link.coupang.com/a/jwcRPO1l7s", "primary": true}]},
-{"id": "coupang-20261216-05", "rank": null, "title": "KUMORI 극세사 무릎담요", "store": "쿠팡", "category": "생활", "price": 33900, "image": "https://t3a.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/668e/0bd120c39b78e1fe3a3342faf5b0ce77759965e1fb828bc1757327cbdc67.png", "links": [{"label": "쿠팡에서 보기", "url": "https://link.coupang.com/a/jwcSqVFCJE", "primary": true}]},
-{"id": "coupang-20261216-06", "rank": null, "title": "홈플래닛 PTC 타워 온풍기", "store": "쿠팡", "category": "생활", "price": 39990, "image": "https://t2a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/5570926200647505-ef582000-4ce0-469a-8bce-af81e14285dc.jpg", "links": [{"label": "쿠팡에서 보기", "url": "https://link.coupang.com/a/jwcS5vsqzs", "primary": true}]},
-{"id": "coupang-20261216-07", "rank": null, "title": "홈플래닛 초음파 가습기 4L", "store": "쿠팡", "category": "생활", "price": 23690, "image": "https://t4a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/26159416953419-37907c07-742f-4851-af1e-1d2a176b996f.jpg", "links": [{"label": "쿠팡에서 보기", "url": "https://link.coupang.com/a/jwcTERV7fM", "primary": true}]},
-{"id": "coupang-20261216-08", "rank": null, "title": "HanilMedical 탄소 전기방석", "store": "쿠팡", "category": "생활", "price": 14900, "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2025/10/09/10/4/608f4c24-aa99-461b-9fa4-386c4353bac0.jpg", "links": [{"label": "쿠팡에서 보기", "url": "https://link.coupang.com/a/jwcUbt44v6", "primary": true}]},
-{"id": "coupang-20261216-09", "rank": null, "title": "누아트 충전식 손난로 6000mAh", "store": "쿠팡", "category": "생활", "price": 17900, "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2025/11/12/18/8/39fc1380-311d-492f-82e4-d32f5f15af6c.jpg", "links": [{"label": "쿠팡에서 보기", "url": "https://link.coupang.com/a/jwcUNkNNZc", "primary": true}]},
-{"id": "coupang-20261216-10", "rank": null, "title": "보바 고속충전 보조배터리 10000mAh", "store": "쿠팡", "category": "생활", "price": 33900, "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/07/29/14/4/7e71b6c5-cae4-4963-b33a-609de773a15f.jpg", "links": [{"label": "쿠팡에서 보기", "url": "https://link.coupang.com/a/jwcVoByL7Z", "primary": true}]},
-{"id": "coupang-20261216-11", "rank": null, "title": "탐사 클래식 물티슈 100매 10개", "store": "쿠팡", "category": "생활", "price": 7890, "image": "https://t1c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/406694186720002-73dc50df-9a55-4c6c-95b6-5bf719910328.jpg", "links": [{"label": "쿠팡에서 보기", "url": "https://link.coupang.com/a/jwcVYxuUG4", "primary": true}]},
-{"id": "coupang-20261216-12", "rank": null, "title": "이지하임 수면양말 4켤레", "store": "쿠팡", "category": "생활", "price": 8400, "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/180d/4655c26dc8f95c573cfed1a50f2808fd81fed501c07d4271edf4c647dba6.png", "links": [{"label": "쿠팡에서 보기", "url": "https://link.coupang.com/a/jwcWJN04Wq", "primary": true}]},
-{"id": "coupang-20261216-13", "rank": null, "title": "겨울 스마트폰 터치 기모 방한장갑", "store": "쿠팡", "category": "생활", "price": 6890, "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/871e/d5f4dc7239f71ff4dd09b8cde8df6afec5b1927a14ce2a90f99e11a5b05b.png", "links": [{"label": "쿠팡에서 보기", "url": "https://link.coupang.com/a/jwcXj94jts", "primary": true}]},
-{"id": "coupang-20261216-14", "rank": null, "title": "HanilMedical 탄소열선 전기요", "store": "쿠팡", "category": "생활", "price": 27900, "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/213045621520415-179662fb-0af6-47d8-8b45-f87ce362a55b.jpg", "links": [{"label": "쿠팡에서 보기", "url": "https://link.coupang.com/a/jwcX6m2q8O", "primary": true}]},
-{"id": "coupang-20261216-15", "rank": null, "title": "닌자 크리스피 유리 에어프라이어", "store": "쿠팡", "category": "생활", "price": 179000, "image": "https://t5c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/06/02/17/5/e4d7b71c-5f59-4709-a068-fc133c561c80.jpg", "links": [{"label": "쿠팡에서 보기", "url": "https://link.coupang.com/a/jwcYKzzxGC", "primary": true}]},
-{"id": "coupang-20261216-16", "rank": null, "title": "리쏘 벨라3 안마의자", "store": "쿠팡", "category": "생활", "price": 1346730, "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/86668210061774-600c956e-ee5c-4f5a-b5a0-45eae2db0793.jpg", "links": [{"label": "쿠팡에서 보기", "url": "https://link.coupang.com/a/jwcZyMPIJM", "primary": true}]},
-{"id": "coupang-20261216-17", "rank": null, "title": "LG 55인치 4K UHD TV", "store": "쿠팡", "category": "생활", "price": 629000, "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/image_audit/advertiser/1757315654875/50a9edd3-d1f9-4feb-9691-4da7a504ae3b.jpg", "links": [{"label": "쿠팡에서 보기", "url": "https://link.coupang.com/a/jwc0f18UZE", "primary": true}]},
-{"id": "coupang-20261216-18", "rank": null, "title": "삼성전자 갤럭시 S26 256G", "store": "쿠팡", "category": "생활", "price": 787510, "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/image_audit/stage/manual/adfcc7ce0e9e0f0ff7fcb9535151e8a307f91350f5dce74046b7d01d709b_1796188950402.jpg", "links": [{"label": "쿠팡에서 보기", "url": "https://link.coupang.com/a/jwc0QdeEBU", "primary": true}]},
-{"id": "coupang-20261216-19", "rank": null, "title": "LG 코드제로 A5", "store": "쿠팡", "category": "생활", "price": 381560, "image": "https://t3a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/386903854460413-d9a98a3a-131e-4c07-92b7-9289c312a795.jpg", "links": [{"label": "쿠팡에서 보기", "url": "https://link.coupang.com/a/jwc1vsnrEG", "primary": true}]},
-{"id": "coupang-20261216-20", "rank": null, "title": "LG 퓨리케어 360 공기청정기", "store": "쿠팡", "category": "생활", "price": 357710, "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/02/06/17/2/7d5fa57a-6cd3-4748-8549-ecdd4efbb58d.jpg", "links": [{"label": "쿠팡에서 보기", "url": "https://link.coupang.com/a/jwc19tCDo4", "primary": true}]},
+    {
+      "id": "coupang-20261221-heatplate",
+      "rank": null,
+      "title": "귀월미 냄비 보호 가열판 가스레인지 열전도판",
+      "store": "쿠팡",
+      "category": "생활·가전",
+      "badge": "주방 판매 6위",
+      "price": 15600,
+      "originalPrice": null,
+      "off": null,
+      "rating": null,
+      "reviews": null,
+      "priceNote": "인포크 파트너스 판매 랭킹 기준 · 2026-12-21 확인",
+      "desc": "가스레인지 위에 올려 냄비 바닥을 보호하는 열전도판 — 주방용품 판매 랭킹 6위",
+      "ship": null,
+      "image": "images/dream_mascot.jpg",
+      "links": [
+        {
+          "label": "쿠팡에서 15,600원에 보기",
+          "url": "https://link.coupang.com/a/jECkUHAfTg",
+          "primary": true
+        }
+      ],
+      "inpock": "https://link.inpock.co.kr/to0719",
+      "tags": [
+        "가열판",
+        "열전도판",
+        "냄비보호",
+        "주방",
+        "가스레인지"
+      ]
+    },
+    {
+      "id": "coupang-20261221-antifog",
+      "rank": null,
+      "title": "더클래스 안티포그 김서림 방지제 120ml 2개",
+      "store": "쿠팡",
+      "category": "겨울·방한",
+      "badge": "자동차 판매 2위",
+      "price": 19620,
+      "originalPrice": null,
+      "off": null,
+      "rating": null,
+      "reviews": null,
+      "priceNote": "인포크 파트너스 판매 랭킹 기준 · 2026-12-21 확인",
+      "desc": "겨울철 차량 유리 김서림 방지제 — 자동차용품 판매 랭킹 2위",
+      "ship": null,
+      "image": "images/dream_mascot.jpg",
+      "links": [
+        {
+          "label": "쿠팡에서 19,620원에 보기",
+          "url": "https://link.coupang.com/a/jEClZPRtiS",
+          "primary": true
+        }
+      ],
+      "inpock": "https://link.inpock.co.kr/to0719",
+      "tags": [
+        "김서림",
+        "안티포그",
+        "자동차",
+        "겨울",
+        "유리"
+      ]
+    },
+    {
+      "id": "coupang-20261221-fruitwash",
+      "rank": null,
+      "title": "그린그램 칼슘파우더 과일 세정제 150g 3개",
+      "store": "쿠팡",
+      "category": "생활·가전",
+      "badge": "생활 판매 2위",
+      "price": 28400,
+      "originalPrice": null,
+      "off": null,
+      "rating": null,
+      "reviews": null,
+      "priceNote": "인포크 파트너스 판매 랭킹 기준 · 2026-12-21 확인",
+      "desc": "과일·채소 세척용 칼슘파우더 — 생활용품 판매 랭킹 2위",
+      "ship": null,
+      "image": "images/dream_mascot.jpg",
+      "links": [
+        {
+          "label": "쿠팡에서 28,400원에 보기",
+          "url": "https://link.coupang.com/a/jECm0655dk",
+          "primary": true
+        }
+      ],
+      "inpock": "https://link.inpock.co.kr/to0719",
+      "tags": [
+        "과일세정제",
+        "칼슘파우더",
+        "세척",
+        "생활",
+        "그린그램"
+      ]
+    },
+    {
+      "id": "coupang-20261219-handcream",
+      "rank": null,
+      "title": "메디플라워 보니타 가든 핸드크림 6종세트",
+      "store": "쿠팡",
+      "category": "뷰티·케어",
+      "badge": "연말 선물",
+      "price": 11900,
+      "originalPrice": null,
+      "off": null,
+      "rating": 5.0,
+      "reviews": "10,126",
+      "priceNote": "인포크링크 등록가 · 2026-12-19 기준",
+      "desc": "시어버터·보태니컬 6종 75ml + 쇼핑백 — 1만 원대 연말 선물 세트",
+      "ship": "로켓배송",
+      "image": "images/handcream_1219.jpg",
+      "links": [
+        {
+          "label": "쿠팡에서 11,900원에 보기",
+          "url": "https://link.coupang.com/a/jBeNDpJeii",
+          "primary": true
+        }
+      ],
+      "inpock": "https://link.inpock.co.kr/to0719",
+      "tags": [
+        "핸드크림",
+        "선물세트",
+        "연말",
+        "메디플라워",
+        "보니타가든",
+        "6종"
+      ]
+    },
+    {
+      "id": "coupang-20261219-candle",
+      "rank": null,
+      "title": "양키캔들 보티브 캔들 3종 선물세트",
+      "store": "쿠팡",
+      "category": "생활·가전",
+      "badge": "집들이 선물",
+      "price": 14160,
+      "originalPrice": null,
+      "off": null,
+      "rating": 5.0,
+      "reviews": "1,651",
+      "priceNote": "인포크링크 등록가 · 2026-12-19 기준",
+      "desc": "보티브 캔들 3종(향 랜덤) + 실버나무 홀더 + 선물박스 + 쇼핑백",
+      "ship": "로켓배송",
+      "image": "images/candle_1219.jpg",
+      "links": [
+        {
+          "label": "쿠팡에서 14,160원에 보기",
+          "url": "https://link.coupang.com/a/jBePyHzDPw",
+          "primary": true
+        }
+      ],
+      "inpock": "https://link.inpock.co.kr/to0719",
+      "tags": [
+        "양키캔들",
+        "보티브",
+        "캔들",
+        "선물세트",
+        "집들이",
+        "연말"
+      ]
+    },
+    {
+      "id": "coupang-20261219-blanket",
+      "rank": null,
+      "title": "코멧 홈 포근 플리스 똑딱이 담요",
+      "store": "쿠팡",
+      "category": "겨울·방한",
+      "badge": "무릎담요",
+      "price": 6590,
+      "originalPrice": null,
+      "off": null,
+      "rating": 5.0,
+      "reviews": "6,257",
+      "priceNote": "인포크링크 등록가 · 2026-12-19 기준",
+      "desc": "플리스 + 극세사 양면 똑딱이 담요 — 무릎·어깨 망토 겸용",
+      "ship": "로켓배송",
+      "image": "images/blanket_1219.jpg",
+      "links": [
+        {
+          "label": "쿠팡에서 6,590원에 보기",
+          "url": "https://link.coupang.com/a/jBeRt0zN36",
+          "primary": true
+        }
+      ],
+      "inpock": "https://link.inpock.co.kr/to0719",
+      "tags": [
+        "담요",
+        "무릎담요",
+        "똑딱이",
+        "코멧",
+        "겨울",
+        "방한"
+      ]
+    },
+    {
+      "id": "xmas-tree-set",
+      "rank": null,
+      "title": "120cm 트리 + 지네전구 + 오너먼트 풀세트",
+      "store": "쿠팡",
+      "category": "🎄 크리스마스",
+      "badge": "트리 풀세트",
+      "price": 29900,
+      "originalPrice": null,
+      "off": null,
+      "rating": null,
+      "reviews": null,
+      "priceNote": "인포크링크 등록가 · 2026-12-17 기준",
+      "desc": "전구·오너먼트·보관가방까지 한 번에 끝내는 120cm 인조트리",
+      "ship": "",
+      "image": "images/xmas_tree_set.jpg",
+      "links": [
+        {
+          "label": "쿠팡에서 29,900원에 보기",
+          "url": "https://link.coupang.com/a/jx4hAO6Fbw",
+          "primary": true
+        }
+      ],
+      "inpock": "https://link.inpock.co.kr/to0719",
+      "tags": [
+        "크리스마스",
+        "트리",
+        "120cm",
+        "지네전구",
+        "오너먼트",
+        "선물"
+      ]
+    },
+    {
+      "id": "xmas-lights",
+      "rank": null,
+      "title": "드레스 지네전구 600구 + 탑별 200cm",
+      "store": "쿠팡",
+      "category": "🎄 크리스마스",
+      "badge": "600구 전구",
+      "price": 28900,
+      "originalPrice": null,
+      "off": null,
+      "rating": null,
+      "reviews": null,
+      "priceNote": "인포크링크 등록가 · 2026-12-17 기준",
+      "desc": "트리에 감으면 끝 — 15줄 600구 전구와 탑별",
+      "ship": "",
+      "image": "images/xmas_lights.jpg",
+      "links": [
+        {
+          "label": "쿠팡에서 28,900원에 보기",
+          "url": "https://link.coupang.com/a/jx4niOPpEi",
+          "primary": true
+        }
+      ],
+      "inpock": "https://link.inpock.co.kr/to0719",
+      "tags": [
+        "크리스마스",
+        "지네전구",
+        "전구",
+        "탑별",
+        "트리장식",
+        "선물"
+      ]
+    },
+    {
+      "id": "xmas-ornament",
+      "rank": null,
+      "title": "베베데코 트리 오너먼트 장식 세트",
+      "store": "쿠팡",
+      "category": "🎄 크리스마스",
+      "badge": "화이트·실버",
+      "price": 29900,
+      "originalPrice": null,
+      "off": null,
+      "rating": null,
+      "reviews": null,
+      "priceNote": "인포크링크 등록가 · 2026-12-17 기준",
+      "desc": "화이트·실버 톤 장식으로 트리 분위기 바꾸기",
+      "ship": "",
+      "image": "images/xmas_ornament.jpg",
+      "links": [
+        {
+          "label": "쿠팡에서 29,900원에 보기",
+          "url": "https://link.coupang.com/a/jx4uE9akWO",
+          "primary": true
+        }
+      ],
+      "inpock": "https://link.inpock.co.kr/to0719",
+      "tags": [
+        "크리스마스",
+        "오너먼트",
+        "트리장식",
+        "베베데코",
+        "화이트",
+        "실버"
+      ]
+    },
+    {
+      "id": "xmas-minitree",
+      "rank": null,
+      "title": "올인원 LED 미니트리 + 전구 100구 + 스커트 세트",
+      "store": "쿠팡",
+      "category": "🎄 크리스마스",
+      "badge": "미니트리 세트",
+      "price": 20930,
+      "originalPrice": null,
+      "off": null,
+      "rating": null,
+      "reviews": null,
+      "priceNote": "인포크링크 등록가 · 2026-12-17 기준",
+      "desc": "미니트리·전구·스커트까지 한 세트 — 원룸·사무실 책상용",
+      "ship": "",
+      "image": "images/xmas_minitree.jpg",
+      "links": [
+        {
+          "label": "쿠팡에서 20,930원에 보기",
+          "url": "https://link.coupang.com/a/jx4wn9snSe",
+          "primary": true
+        }
+      ],
+      "inpock": "https://link.inpock.co.kr/to0719",
+      "tags": [
+        "크리스마스",
+        "미니트리",
+        "LED",
+        "전구",
+        "스커트",
+        "원룸"
+      ]
+    },
+    {
+      "id": "xmas-moodlight",
+      "rank": null,
+      "title": "TV 뮤직워터볼 무드등 (눈 내리는 크리스마스)",
+      "store": "쿠팡",
+      "category": "🎄 크리스마스",
+      "badge": "무드등",
+      "price": 41930,
+      "originalPrice": null,
+      "off": null,
+      "rating": null,
+      "reviews": null,
+      "priceNote": "인포크링크 등록가 · 2026-12-17 기준",
+      "desc": "눈 내리는 TV 워터볼 — 음악 나오는 크리스마스 무드등",
+      "ship": "",
+      "image": "images/xmas_moodlight.jpg",
+      "links": [
+        {
+          "label": "쿠팡에서 41,930원에 보기",
+          "url": "https://link.coupang.com/a/jx4wV4N1Ii",
+          "primary": true
+        }
+      ],
+      "inpock": "https://link.inpock.co.kr/to0719",
+      "tags": [
+        "크리스마스",
+        "무드등",
+        "워터볼",
+        "TV",
+        "뮤직",
+        "선물"
+      ]
+    },
+    {
+      "id": "xmas-snowglobe",
+      "rank": null,
+      "title": "미니 눈사람 가족 워터볼",
+      "store": "쿠팡",
+      "category": "🎄 크리스마스",
+      "badge": "6천원대",
+      "price": 6230,
+      "originalPrice": null,
+      "off": null,
+      "rating": null,
+      "reviews": null,
+      "priceNote": "인포크링크 등록가 · 2026-12-17 기준",
+      "desc": "6천원대 선물 소품 — 책상 위 미니 워터볼",
+      "ship": "",
+      "image": "images/xmas_snowglobe.jpg",
+      "links": [
+        {
+          "label": "쿠팡에서 6,230원에 보기",
+          "url": "https://link.coupang.com/a/jx4xCBgBpY",
+          "primary": true
+        }
+      ],
+      "inpock": "https://link.inpock.co.kr/to0719",
+      "tags": [
+        "크리스마스",
+        "워터볼",
+        "눈사람",
+        "선물",
+        "소품"
+      ]
+    },
+    {
+      "id": "coupang-20261216-01",
+      "rank": null,
+      "title": "하루온 군인핫팩 160g 30개",
+      "store": "쿠팡",
+      "category": "생활",
+      "price": 12660,
+      "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/141596891207253-e010e829-ed6e-45f5-8d31-5f2312a1a68e.jpg",
+      "links": [
+        {
+          "label": "쿠팡에서 보기",
+          "url": "https://link.coupang.com/a/jwcOkiSu04",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "coupang-20261216-02",
+      "rank": null,
+      "title": "롤앤롤 라벤더 화장지 30롤 3개",
+      "store": "쿠팡",
+      "category": "생활",
+      "price": 32140,
+      "image": "https://t4a.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/60f1/dc06e98dfda5070d118159a09bb7ce37561fb05346357a38c9f0967a935b.png",
+      "links": [
+        {
+          "label": "쿠팡에서 보기",
+          "url": "https://link.coupang.com/a/jwcPS9u2zQ",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "coupang-20261216-03",
+      "rank": null,
+      "title": "터치 고농축 액체세제 코델리아 3.05L 8개",
+      "store": "쿠팡",
+      "category": "생활",
+      "price": 39300,
+      "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/8858/e4a0fd5e03f295ac69cd8d3123171f5e2d607165c33cf879e83857acabcd.jpg",
+      "links": [
+        {
+          "label": "쿠팡에서 보기",
+          "url": "https://link.coupang.com/a/jwcQYBMO4q",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "coupang-20261216-04",
+      "rank": null,
+      "title": "테조 퍼퓸 포밍 핸드워시 6개",
+      "store": "쿠팡",
+      "category": "생활",
+      "price": 21740,
+      "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/299681534076295-58dd9553-bd51-476b-98c4-a7f4082351c8.jpg",
+      "links": [
+        {
+          "label": "쿠팡에서 보기",
+          "url": "https://link.coupang.com/a/jwcRPO1l7s",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "coupang-20261216-05",
+      "rank": null,
+      "title": "KUMORI 극세사 무릎담요",
+      "store": "쿠팡",
+      "category": "생활",
+      "price": 33900,
+      "image": "https://t3a.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/668e/0bd120c39b78e1fe3a3342faf5b0ce77759965e1fb828bc1757327cbdc67.png",
+      "links": [
+        {
+          "label": "쿠팡에서 보기",
+          "url": "https://link.coupang.com/a/jwcSqVFCJE",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "coupang-20261216-06",
+      "rank": null,
+      "title": "홈플래닛 PTC 타워 온풍기",
+      "store": "쿠팡",
+      "category": "생활",
+      "price": 39990,
+      "image": "https://t2a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/5570926200647505-ef582000-4ce0-469a-8bce-af81e14285dc.jpg",
+      "links": [
+        {
+          "label": "쿠팡에서 보기",
+          "url": "https://link.coupang.com/a/jwcS5vsqzs",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "coupang-20261216-07",
+      "rank": null,
+      "title": "홈플래닛 초음파 가습기 4L",
+      "store": "쿠팡",
+      "category": "생활",
+      "price": 23690,
+      "image": "https://t4a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/26159416953419-37907c07-742f-4851-af1e-1d2a176b996f.jpg",
+      "links": [
+        {
+          "label": "쿠팡에서 보기",
+          "url": "https://link.coupang.com/a/jwcTERV7fM",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "coupang-20261216-08",
+      "rank": null,
+      "title": "HanilMedical 탄소 전기방석",
+      "store": "쿠팡",
+      "category": "생활",
+      "price": 14900,
+      "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2025/10/09/10/4/608f4c24-aa99-461b-9fa4-386c4353bac0.jpg",
+      "links": [
+        {
+          "label": "쿠팡에서 보기",
+          "url": "https://link.coupang.com/a/jwcUbt44v6",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "coupang-20261216-09",
+      "rank": null,
+      "title": "누아트 충전식 손난로 6000mAh",
+      "store": "쿠팡",
+      "category": "생활",
+      "price": 17900,
+      "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2025/11/12/18/8/39fc1380-311d-492f-82e4-d32f5f15af6c.jpg",
+      "links": [
+        {
+          "label": "쿠팡에서 보기",
+          "url": "https://link.coupang.com/a/jwcUNkNNZc",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "coupang-20261216-10",
+      "rank": null,
+      "title": "보바 고속충전 보조배터리 10000mAh",
+      "store": "쿠팡",
+      "category": "생활",
+      "price": 33900,
+      "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/07/29/14/4/7e71b6c5-cae4-4963-b33a-609de773a15f.jpg",
+      "links": [
+        {
+          "label": "쿠팡에서 보기",
+          "url": "https://link.coupang.com/a/jwcVoByL7Z",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "coupang-20261216-11",
+      "rank": null,
+      "title": "탐사 클래식 물티슈 100매 10개",
+      "store": "쿠팡",
+      "category": "생활",
+      "price": 7890,
+      "image": "https://t1c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/406694186720002-73dc50df-9a55-4c6c-95b6-5bf719910328.jpg",
+      "links": [
+        {
+          "label": "쿠팡에서 보기",
+          "url": "https://link.coupang.com/a/jwcVYxuUG4",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "coupang-20261216-12",
+      "rank": null,
+      "title": "이지하임 수면양말 4켤레",
+      "store": "쿠팡",
+      "category": "생활",
+      "price": 8400,
+      "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/180d/4655c26dc8f95c573cfed1a50f2808fd81fed501c07d4271edf4c647dba6.png",
+      "links": [
+        {
+          "label": "쿠팡에서 보기",
+          "url": "https://link.coupang.com/a/jwcWJN04Wq",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "coupang-20261216-13",
+      "rank": null,
+      "title": "겨울 스마트폰 터치 기모 방한장갑",
+      "store": "쿠팡",
+      "category": "생활",
+      "price": 6890,
+      "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/871e/d5f4dc7239f71ff4dd09b8cde8df6afec5b1927a14ce2a90f99e11a5b05b.png",
+      "links": [
+        {
+          "label": "쿠팡에서 보기",
+          "url": "https://link.coupang.com/a/jwcXj94jts",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "coupang-20261216-14",
+      "rank": null,
+      "title": "HanilMedical 탄소열선 전기요",
+      "store": "쿠팡",
+      "category": "생활",
+      "price": 27900,
+      "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/213045621520415-179662fb-0af6-47d8-8b45-f87ce362a55b.jpg",
+      "links": [
+        {
+          "label": "쿠팡에서 보기",
+          "url": "https://link.coupang.com/a/jwcX6m2q8O",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "coupang-20261216-15",
+      "rank": null,
+      "title": "닌자 크리스피 유리 에어프라이어",
+      "store": "쿠팡",
+      "category": "생활",
+      "price": 179000,
+      "image": "https://t5c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/06/02/17/5/e4d7b71c-5f59-4709-a068-fc133c561c80.jpg",
+      "links": [
+        {
+          "label": "쿠팡에서 보기",
+          "url": "https://link.coupang.com/a/jwcYKzzxGC",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "coupang-20261216-16",
+      "rank": null,
+      "title": "리쏘 벨라3 안마의자",
+      "store": "쿠팡",
+      "category": "생활",
+      "price": 1346730,
+      "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/86668210061774-600c956e-ee5c-4f5a-b5a0-45eae2db0793.jpg",
+      "links": [
+        {
+          "label": "쿠팡에서 보기",
+          "url": "https://link.coupang.com/a/jwcZyMPIJM",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "coupang-20261216-17",
+      "rank": null,
+      "title": "LG 55인치 4K UHD TV",
+      "store": "쿠팡",
+      "category": "생활",
+      "price": 629000,
+      "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/image_audit/advertiser/1757315654875/50a9edd3-d1f9-4feb-9691-4da7a504ae3b.jpg",
+      "links": [
+        {
+          "label": "쿠팡에서 보기",
+          "url": "https://link.coupang.com/a/jwc0f18UZE",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "coupang-20261216-18",
+      "rank": null,
+      "title": "삼성전자 갤럭시 S26 256G",
+      "store": "쿠팡",
+      "category": "생활",
+      "price": 787510,
+      "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/image_audit/stage/manual/adfcc7ce0e9e0f0ff7fcb9535151e8a307f91350f5dce74046b7d01d709b_1796188950402.jpg",
+      "links": [
+        {
+          "label": "쿠팡에서 보기",
+          "url": "https://link.coupang.com/a/jwc0QdeEBU",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "coupang-20261216-19",
+      "rank": null,
+      "title": "LG 코드제로 A5",
+      "store": "쿠팡",
+      "category": "생활",
+      "price": 381560,
+      "image": "https://t3a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/386903854460413-d9a98a3a-131e-4c07-92b7-9289c312a795.jpg",
+      "links": [
+        {
+          "label": "쿠팡에서 보기",
+          "url": "https://link.coupang.com/a/jwc1vsnrEG",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "coupang-20261216-20",
+      "rank": null,
+      "title": "LG 퓨리케어 360 공기청정기",
+      "store": "쿠팡",
+      "category": "생활",
+      "price": 357710,
+      "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/02/06/17/2/7d5fa57a-6cd3-4748-8549-ecdd4efbb58d.jpg",
+      "links": [
+        {
+          "label": "쿠팡에서 보기",
+          "url": "https://link.coupang.com/a/jwc19tCDo4",
+          "primary": true
+        }
+      ]
+    },
     {
       "id": "pulio-v3-gift",
       "rank": 1,
