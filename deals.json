@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "checkedAt": "2026-11-27 16:10 KST",
   "siteTitle": "오늘의 핫딜 · 드림이의 특가 편집샵",
   "curator": {
@@ -22,6 +22,38 @@
     "sub": "선물세트 구성 그대로 159,000원 · 브랜드 공식 스토어 판매가"
   },
   "items": [
+    {
+      "id": "coupang-20261223-magsafe-case",
+      "rank": null,
+      "title": "신지모루 전기종 맥세이프 M 에어클로 베이직 마그네틱 휴대폰 케이스",
+      "store": "쿠팡",
+      "category": "생활·가전",
+      "badge": "가전디지털 판매 5위",
+      "price": 13150,
+      "originalPrice": null,
+      "off": null,
+      "rating": 4.8,
+      "reviews": "54,023",
+      "priceNote": "인포크 파트너스 판매 랭킹 기준 · 2026-12-23 확인",
+      "desc": "기종별 맥세이프 마그네틱 케이스 — 가전디지털 판매 랭킹 5위 · 기종별 옵션 70개(일부 14,150원)",
+      "ship": "로켓배송",
+      "image": "images/magsafe_case_1223.jpg",
+      "links": [
+        {
+          "label": "쿠팡에서 13,150원에 보기",
+          "url": "https://link.coupang.com/a/jHIdcm5QKO",
+          "primary": true
+        }
+      ],
+      "inpock": "https://link.inpock.co.kr/to0719",
+      "tags": [
+        "맥세이프",
+        "휴대폰케이스",
+        "신지모루",
+        "케이스",
+        "가전디지털"
+      ]
+    },
     {
       "id": "coupang-20261221-heatplate",
       "rank": null,
