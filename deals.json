@@ -9,11 +9,12 @@
   },
   "categories": [
     "전체",
-    "🎄 크리스마스",
+    "생활",
     "생활·가전",
     "겨울·방한",
     "뷰티·케어",
-    "토스 특가"
+    "토스 특가",
+    "🎄 크리스마스"
   ],
   "spotlight": {
     "id": "pulio-v3-gift",
@@ -453,7 +454,7 @@
       "store": "쿠팡",
       "category": "생활",
       "price": 12660,
-      "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/141596891207253-e010e829-ed6e-45f5-8d31-5f2312a1a68e.jpg",
+      "image": "images/coupang_1216_01.jpg",
       "links": [
         {
           "label": "쿠팡에서 보기",
@@ -469,7 +470,7 @@
       "store": "쿠팡",
       "category": "생활",
       "price": 32140,
-      "image": "https://t4a.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/60f1/dc06e98dfda5070d118159a09bb7ce37561fb05346357a38c9f0967a935b.png",
+      "image": "images/coupang_1216_02.jpg",
       "links": [
         {
           "label": "쿠팡에서 보기",
@@ -485,7 +486,7 @@
       "store": "쿠팡",
       "category": "생활",
       "price": 39300,
-      "image": "https://thumbnail1.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/8858/e4a0fd5e03f295ac69cd8d3123171f5e2d607165c33cf879e83857acabcd.jpg",
+      "image": "images/coupang_1216_03.jpg",
       "links": [
         {
           "label": "쿠팡에서 보기",
@@ -501,7 +502,7 @@
       "store": "쿠팡",
       "category": "생활",
       "price": 21740,
-      "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/299681534076295-58dd9553-bd51-476b-98c4-a7f4082351c8.jpg",
+      "image": "images/coupang_1216_04.jpg",
       "links": [
         {
           "label": "쿠팡에서 보기",
@@ -517,7 +518,7 @@
       "store": "쿠팡",
       "category": "생활",
       "price": 33900,
-      "image": "https://t3a.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/668e/0bd120c39b78e1fe3a3342faf5b0ce77759965e1fb828bc1757327cbdc67.png",
+      "image": "images/coupang_1216_05.jpg",
       "links": [
         {
           "label": "쿠팡에서 보기",
@@ -533,7 +534,7 @@
       "store": "쿠팡",
       "category": "생활",
       "price": 39990,
-      "image": "https://t2a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/5570926200647505-ef582000-4ce0-469a-8bce-af81e14285dc.jpg",
+      "image": "images/coupang_1216_06.jpg",
       "links": [
         {
           "label": "쿠팡에서 보기",
@@ -549,7 +550,7 @@
       "store": "쿠팡",
       "category": "생활",
       "price": 23690,
-      "image": "https://t4a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/26159416953419-37907c07-742f-4851-af1e-1d2a176b996f.jpg",
+      "image": "images/coupang_1216_07.jpg",
       "links": [
         {
           "label": "쿠팡에서 보기",
@@ -565,7 +566,7 @@
       "store": "쿠팡",
       "category": "생활",
       "price": 14900,
-      "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2025/10/09/10/4/608f4c24-aa99-461b-9fa4-386c4353bac0.jpg",
+      "image": "images/coupang_1216_08.jpg",
       "links": [
         {
           "label": "쿠팡에서 보기",
@@ -581,7 +582,7 @@
       "store": "쿠팡",
       "category": "생활",
       "price": 17900,
-      "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2025/11/12/18/8/39fc1380-311d-492f-82e4-d32f5f15af6c.jpg",
+      "image": "images/coupang_1216_09.jpg",
       "links": [
         {
           "label": "쿠팡에서 보기",
@@ -597,7 +598,7 @@
       "store": "쿠팡",
       "category": "생활",
       "price": 33900,
-      "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/07/29/14/4/7e71b6c5-cae4-4963-b33a-609de773a15f.jpg",
+      "image": "images/coupang_1216_10.jpg",
       "links": [
         {
           "label": "쿠팡에서 보기",
@@ -613,7 +614,7 @@
       "store": "쿠팡",
       "category": "생활",
       "price": 7890,
-      "image": "https://t1c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/406694186720002-73dc50df-9a55-4c6c-95b6-5bf719910328.jpg",
+      "image": "images/coupang_1216_11.jpg",
       "links": [
         {
           "label": "쿠팡에서 보기",
@@ -629,7 +630,7 @@
       "store": "쿠팡",
       "category": "생활",
       "price": 8400,
-      "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/180d/4655c26dc8f95c573cfed1a50f2808fd81fed501c07d4271edf4c647dba6.png",
+      "image": "images/coupang_1216_12.jpg",
       "links": [
         {
           "label": "쿠팡에서 보기",
@@ -645,7 +646,7 @@
       "store": "쿠팡",
       "category": "생활",
       "price": 6890,
-      "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/871e/d5f4dc7239f71ff4dd09b8cde8df6afec5b1927a14ce2a90f99e11a5b05b.png",
+      "image": "images/coupang_1216_13.jpg",
       "links": [
         {
           "label": "쿠팡에서 보기",
@@ -661,7 +662,7 @@
       "store": "쿠팡",
       "category": "생활",
       "price": 27900,
-      "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/213045621520415-179662fb-0af6-47d8-8b45-f87ce362a55b.jpg",
+      "image": "images/coupang_1216_14.jpg",
       "links": [
         {
           "label": "쿠팡에서 보기",
@@ -677,7 +678,7 @@
       "store": "쿠팡",
       "category": "생활",
       "price": 179000,
-      "image": "https://t5c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/06/02/17/5/e4d7b71c-5f59-4709-a068-fc133c561c80.jpg",
+      "image": "images/coupang_1216_15.jpg",
       "links": [
         {
           "label": "쿠팡에서 보기",
@@ -693,7 +694,7 @@
       "store": "쿠팡",
       "category": "생활",
       "price": 1346730,
-      "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/86668210061774-600c956e-ee5c-4f5a-b5a0-45eae2db0793.jpg",
+      "image": "images/coupang_1216_16.jpg",
       "links": [
         {
           "label": "쿠팡에서 보기",
@@ -709,7 +710,7 @@
       "store": "쿠팡",
       "category": "생활",
       "price": 629000,
-      "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/image_audit/advertiser/1757315654875/50a9edd3-d1f9-4feb-9691-4da7a504ae3b.jpg",
+      "image": "images/coupang_1216_17.jpg",
       "links": [
         {
           "label": "쿠팡에서 보기",
@@ -725,7 +726,7 @@
       "store": "쿠팡",
       "category": "생활",
       "price": 787510,
-      "image": "https://thumbnail6.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/image_audit/stage/manual/adfcc7ce0e9e0f0ff7fcb9535151e8a307f91350f5dce74046b7d01d709b_1796188950402.jpg",
+      "image": "images/coupang_1216_18.jpg",
       "links": [
         {
           "label": "쿠팡에서 보기",
@@ -741,7 +742,7 @@
       "store": "쿠팡",
       "category": "생활",
       "price": 381560,
-      "image": "https://t3a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/386903854460413-d9a98a3a-131e-4c07-92b7-9289c312a795.jpg",
+      "image": "images/coupang_1216_19.jpg",
       "links": [
         {
           "label": "쿠팡에서 보기",
@@ -757,7 +758,7 @@
       "store": "쿠팡",
       "category": "생활",
       "price": 357710,
-      "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/02/06/17/2/7d5fa57a-6cd3-4748-8549-ecdd4efbb58d.jpg",
+      "image": "images/coupang_1216_20.jpg",
       "links": [
         {
           "label": "쿠팡에서 보기",
