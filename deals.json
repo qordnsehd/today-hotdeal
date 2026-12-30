@@ -56,35 +56,35 @@
       ]
     },
     {
-      "id": "coupang-20261221-heatplate",
-      "rank": null,
-      "title": "귀월미 냄비 보호 가열판 가스레인지 열전도판",
+      "id": "partition-heater",
+      "rank": 2,
+      "title": "듀플렉스 접이식 워머박스 파티션히터 DP-PH70X",
+      "brand": "듀플렉스",
       "store": "쿠팡",
-      "category": "생활·가전",
-      "badge": "주방 판매 6위",
-      "price": 15600,
-      "originalPrice": null,
-      "off": null,
+      "category": "겨울·방한",
+      "badge": "91% 특가",
+      "price": 11900,
+      "originalPrice": 146000,
+      "off": 91,
       "rating": null,
-      "reviews": null,
-      "priceNote": "인포크 파트너스 판매 랭킹 기준 · 2026-12-21 확인",
-      "desc": "가스레인지 위에 올려 냄비 바닥을 보호하는 열전도판 — 주방용품 판매 랭킹 6위",
-      "ship": null,
-      "image": "images/heatplate_1221.jpg",
+      "reviews": "1,308",
+      "priceNote": "일반할인가 · 쿠폰에 따라 변동",
+      "desc": "3단 접이식 파티션 · 책상 밑 발난로 · 손/발 겸용 온열",
+      "ship": "무료배송 · 내일 도착",
+      "image": "images/partition-heater.jpg",
       "links": [
         {
-          "label": "쿠팡에서 15,600원에 보기",
-          "url": "https://link.coupang.com/a/jECkUHAfTg",
+          "label": "쿠팡에서 11,900원에 보기",
+          "url": "https://link.coupang.com/a/iS1Ay7Iyiq",
           "primary": true
         }
       ],
-      "inpock": "https://link.inpock.co.kr/to0719",
       "tags": [
-        "가열판",
-        "열전도판",
-        "냄비보호",
-        "주방",
-        "가스레인지"
+        "파티션히터",
+        "발난로",
+        "사무실",
+        "겨울",
+        "온열"
       ]
     },
     {
@@ -805,35 +805,35 @@
       ]
     },
     {
-      "id": "partition-heater",
-      "rank": 2,
-      "title": "듀플렉스 접이식 워머박스 파티션히터 DP-PH70X",
-      "brand": "듀플렉스",
+      "id": "coupang-20261221-heatplate",
+      "rank": null,
+      "title": "귀월미 냄비 보호 가열판 가스레인지 열전도판",
       "store": "쿠팡",
-      "category": "겨울·방한",
-      "badge": "91% 특가",
-      "price": 11900,
-      "originalPrice": 146000,
-      "off": 91,
+      "category": "생활·가전",
+      "badge": "주방 판매 6위",
+      "price": 15600,
+      "originalPrice": null,
+      "off": null,
       "rating": null,
-      "reviews": "1,308",
-      "priceNote": "일반할인가 · 쿠폰에 따라 변동",
-      "desc": "3단 접이식 파티션 · 책상 밑 발난로 · 손/발 겸용 온열",
-      "ship": "무료배송 · 내일 도착",
-      "image": "images/partition-heater.jpg",
+      "reviews": null,
+      "priceNote": "인포크 파트너스 판매 랭킹 기준 · 2026-12-21 확인",
+      "desc": "가스레인지 위에 올려 냄비 바닥을 보호하는 열전도판 — 주방용품 판매 랭킹 6위",
+      "ship": null,
+      "image": "images/heatplate_1221.jpg",
       "links": [
         {
-          "label": "쿠팡에서 11,900원에 보기",
-          "url": "https://link.coupang.com/a/iS1Ay7Iyiq",
+          "label": "쿠팡에서 15,600원에 보기",
+          "url": "https://link.coupang.com/a/jECkUHAfTg",
           "primary": true
         }
       ],
+      "inpock": "https://link.inpock.co.kr/to0719",
       "tags": [
-        "파티션히터",
-        "발난로",
-        "사무실",
-        "겨울",
-        "온열"
+        "가열판",
+        "열전도판",
+        "냄비보호",
+        "주방",
+        "가스레인지"
       ]
     },
     {
